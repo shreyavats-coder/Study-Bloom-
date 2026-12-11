@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff3f6;
+    color: #51434b;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.app {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    color: #d66b91;
+    margin-bottom: 8px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #eacbd5;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 14px;
+    color: #bd6487;
+}
+
+.welcome {
+    background: #f9dce8;
+    line-height: 1.8;
+}
+
+.progress-bar {
+    background: #f3dce5;
+    height: 12px;
+    border-radius: 20px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    background: #d77b9d;
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.timetable p {
+    padding: 10px;
+    margin: 8px 0;
+    background: #fff0f5;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e8bfd0;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+button {
+    background: #d77b9d;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    margin-top: 12px;
+}
+
+li {
+    padding: 10px;
+    background: #fff0f5;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}.subjects input,
+.timetable input {
+    margin-top: 10px;
+}
+
+.subjects li,
+.timetable li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.subjects li button,
+.timetable li button {
+    padding: 7px 12px;
+    font-size: 12px;
+    background: #e99ab5;
+}
+
+button:hover {
+    background: #c65f87;
+}.focus {
+    text-align: center;
+}
+
+#timer {
+    font-size: 48px;
+    font-weight: bold;
+    color: #d66b91;
+    margin: 20px;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.focus button {
+    margin: 5px;
+}/* Full screen dashboard layout */
+
+.app > header,
+.app > .welcome,
+.app > .progress {
+    grid-column: 1 / -1;
+}
+
+/* Feature cards */
+
+.app > section {
+    width: 100%;
+    margin-bottom: 0;
+    min-height: 200px;
+}
+
+/* Better spacing */
+
+header {
+    padding: 30px 10px;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 650px) {
+    .app {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}.app > section {
+    min-height: 160px;
+    padding: 22px;
+}
+
+.welcome {
+    min-height: 130px !important;
+}
+
+.progress {
+    min-height: 130px !important;
+}/* STICKY NOTES */
+
+.sticky-notes {
+    grid-column: 1 / -1;
+    background: #fff0f5;
+    padding: 22px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.sticky-notes h2 {
+    color: #76566b;
+    margin-bottom: 15px;
+}
+
+.note-input textarea {
+    width: 100%;
+    min-height: 90px;
+    padding: 14px;
+    border: 1px solid #e8cbd8;
+    border-radius: 12px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 14px;
+    background: #fffafd;
+    box-sizing: border-box;
+}
+
+#addNoteBtn {
+    margin-top: 10px;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #d9b5cc;
+    color: #513c4b;
+    cursor: pointer;
+}
+
+.notes-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(180px, 1fr)
+    );
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.note-card {
+    background: #fff4bd;
+    padding: 17px;
+    border-radius: 12px;
+    min-height: 100px;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    box-shadow: 0 3px 8px #00000010;
+}
+
+.note-card button {
+    display: block;
+    margin-top: 15px;
+    border: none;
+    background: #f3d3dc;
+    padding: 7px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}/* Dashboard rearrangement */
+
+.app > header {
+    order: 1;
+}
+
+.app > .welcome {
+    order: 2;
+}
+
+.app > .progress {
+    order: 3;
+}
+
+.app > .focus {
+    order: 4;
+    grid-column: 1 / -1;
+}
+
+.app > .subjects {
+    order: 5;
+}
+
+.app > .timetable {
+    order: 6;
+}
+
+.app > .tasks {
+    order: 7;
+}
+
+.app > .sticky-notes {
+    order: 8;
+}

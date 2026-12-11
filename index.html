@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Bloom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <h1>Study Bloom 🌷</h1>
+            <p>Your little space to grow and learn.</p>
+        </header>
+
+        <section class="welcome">
+            <h2>Hello, WARRIORS! 💗</h2>
+            <p>Ready to make today productive?</p>
+        </section>
+
+        <section class="progress">
+            <h2>Today's Progress</h2>
+            <p id="progress-text">0% completed</p>
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+        </section>
+
+        <section class="subjects">
+    <h2>My Subjects 📚</h2>
+
+    <input type="text" id="subject-input"
+           placeholder="Enter subject name">
+
+    <button onclick="addSubject()">Add Subject +</button>
+
+    <ul id="subject-list"></ul>
+</section>
+
+        <section class="timetable">
+    <h2>My Timetable 🕒</h2>
+
+    <input type="text" id="time-input"
+           placeholder="Enter time (e.g. 9 AM)">
+
+    <input type="text" id="class-input"
+           placeholder="Enter subject or activity">
+
+    <button onclick="addSchedule()">Add Schedule +</button>
+
+    <ul id="schedule-list"></ul>
+</section>
+<section class="focus">
+    <h2>Focus Time ⏱️</h2>
+
+    <p id="timer">25:00</p>
+
+    <div class="timer-buttons">
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </div>
+
+    <button onclick="startBreak()">5 Min Break ☕</button>
+</section>
+
+        <section class="tasks">
+            <h2>My Tasks ✨</h2>
+            <input type="text" id="task-input"
+                   placeholder="Enter a new task">
+
+            <button onclick="addTask()">Add Task +</button>
+
+            <ul id="task-list"></ul>
+        </section>
+        <section class="sticky-notes">
+    <h2>📌 My Sticky Notes</h2>
+
+    <div class="note-input">
+        <textarea
+            id="noteInput"
+            placeholder="Write something important..."
+        ></textarea>
+
+        <button id="addNoteBtn">+ Add Note</button>
+    </div>
+
+    <div id="notesContainer" class="notes-container"></div>
+</section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
